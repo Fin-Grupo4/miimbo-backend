@@ -1,0 +1,23 @@
+@miimbo_backend_HostAddress = http://localhost:5123
+
+### Crear usuario
+POST {{miimbo_backend_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Juan",
+  "lastname": "Pérez",
+  "email": "juan@ejemplo.com",
+  "password": "miPassword123"
+}
+
+### Iniciar sesión
+POST {{miimbo_backend_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "juan@ejemplo.com",
+  "password": "miPassword123"
+}
+
+###
